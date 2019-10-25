@@ -17,13 +17,13 @@ $git push origin master
 ### clone reposity
 gitclone git@github.com:lijing94/CityBuildingPerfect3D.git
 ## 2. push file
-$git init
+$git add <your change>
 
-$git add *
+$git status 红色显示改动的文件,绿色为加到add里的文件
 
-$git commit -m ""
+**$git commit -m ""**
 
-$git 
+$git push (enter passwd)
 
 ## 3. pull file
 $git pull
@@ -31,9 +31,6 @@ $git pull
 $git show
 
 ## 删除远程文件夹
-$git status 红色显示改动的文件,绿色为加到add里的文件
-
-$git add
 
 具体操作步骤如下：
 

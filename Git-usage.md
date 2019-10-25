@@ -3,6 +3,7 @@
 ## 1. If you are first time use in your compute.
 ### gen ssh keygen
 cd ~/..ssh/
+
 $ssh-keygen
 ### create reposity
 $git init

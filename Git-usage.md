@@ -30,7 +30,7 @@ $git pull
 ## 4. diff file
 $git show
 
-##删除远程文件夹
+## 删除远程文件夹
 $git status 红色显示改动的文件,绿色为加到add里的文件
 
 $git add

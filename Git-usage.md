@@ -30,9 +30,30 @@ $git pull
 ## 4. diff file
 $git show
 
+##删除远程文件夹
 $git status 红色显示改动的文件,绿色为加到add里的文件
 
 $git add
+
+具体操作步骤如下：
+
+预览将要删除的文件
+
+git rm -r -n --cached 文件/文件夹名称 
+ 
+加上 -n 这个参数，执行命令时，是不会删除任何文件，而是展示此命令要删除的文件列表预览。
+确定无误后删除文件
+
+git rm -r --cached 文件/文件夹名称
+提交到本地并推送到远程服务器
+
+git commit -m "提交说明"
+git push origin master
+修改本地 .gitignore 文件 并提交
+
+  git commit -m "提交说明"
+  git push origin master
+
 
 
 

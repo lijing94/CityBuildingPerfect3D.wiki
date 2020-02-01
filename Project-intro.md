@@ -28,6 +28,10 @@ Ground是个网格Cell,用来移动建筑的
 
 ## BEGround 实现建筑物的移动/判定/地面网格绘制
 
+## Building 作为建筑的基类,所有建筑都是从Building.cs的基类里派生出来的,场景里的DecoRoot作为容器存放着所有的建筑.
+
+### DecoRoot(Decorate) 是一个transform类,在BEGround的ins面板的里指定TrDecoRoot的值为这个GameObject
+
 
 
 

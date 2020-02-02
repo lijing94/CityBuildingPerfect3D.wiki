@@ -5,6 +5,9 @@
 cd ~/..ssh/
 
 $ssh-keygen
+
+https://blog.csdn.net/u013778905/article/details/83501204
+
 ### create reposity
 $git init
 

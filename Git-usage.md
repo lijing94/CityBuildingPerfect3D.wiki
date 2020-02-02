@@ -54,6 +54,23 @@ git push origin master
   git commit -m "提交说明"
   git push origin master
 
+## 6.创建新分支
+例如现在有两个分支，master和develop
+
+ 
+
+git checkout master //进入master分支
+
+git checkout -b frommaster //以master为源创建分支frommaster
+
+ 
+
+ 
+
+git checkout develop //进入develop分支
+
+git checkout -b fromdevelop //以develop为源创建本地分支fromdevelop
+
 
 
 

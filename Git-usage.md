@@ -3,7 +3,7 @@
 ## 1. If you are first time use in your compute.
 ### gen ssh keygen
 ```
-cd ~/..ssh/
+cd ~/.ssh/
 
 $ssh-keygen
 ```
